@@ -2,7 +2,7 @@
 
 ### 1- Liste des groupes:
 
-![](https://github.com/jginguene/natation/blob/master/captures/liste-groupe.jpg)
+![](https://github.com/jginguene/natation/blob/master/captures/liste-groupe.png)
 
 ### 2- Supprimer un groupe:
 
