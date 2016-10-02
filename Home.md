@@ -1,1 +1,3 @@
-Welcome to the natation wiki!
+Page d'accueil du manuel utilisateur.
+
+
