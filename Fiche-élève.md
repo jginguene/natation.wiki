@@ -1,6 +1,4 @@
-## Gestion des élèves:
-
-### 1- Fiche élève:
+## Fiche élève:
 
 ![](https://github.com/jginguene/natation/blob/master/captures/fiche-eleve.png)
 
