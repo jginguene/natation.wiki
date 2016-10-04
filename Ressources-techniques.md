@@ -1,4 +1,5 @@
-Logicile utilisé pour créé les packs d'installation:
+Logiciel utilisé pour créé les packs d'installation:
+
 https://www.ej-technologies.com/download/install4j/files
 
 Icones utilisés  dans l'application:
