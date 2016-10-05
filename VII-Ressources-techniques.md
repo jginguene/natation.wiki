@@ -7,3 +7,6 @@ https://www.iconfinder.com/iconsets/sport-2-android-l-lollipop-icon-pack
 
 https://sqlite.org/
 
+Edition/consultation en direct de la base de données:<br/>
+https://addons.mozilla.org/fr/firefox/addon/sqlite-manager/
+
