@@ -11,9 +11,9 @@ Si on modifie ces donnée puis que l'on sélectionne "Mettre à jour", les donn�
 Il est également possible d'imprimer cet écran via le bouton "Imprimer".
 
 
-### génération des diplomes:
+### génération des diplômes:
 
-Le bouton "export" permet de créer un fichier pdf contenant les diplomes de tous les élèves les uns à la suite des autres dans un document nommé diplomes.pdf et créé dans le répertoire du programme.
+Le bouton "Export pdf" permet de créer un fichier pdf contenant les diplomes de tous les élèves les uns à la suite des autres dans un document nommé diplomes.pdf et créé dans le répertoire du programme.
 
 Une fois le traitement terminé, le message suivant apparait:
 
