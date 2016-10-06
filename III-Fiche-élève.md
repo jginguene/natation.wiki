@@ -22,4 +22,3 @@ Une fois le traitement terminé, le message suivant apparait:
 Ensuite le fichier pdf s'ouvre:
 
 ![](https://github.com/jginguene/natation/blob/master/captures/visu-diplomes.png)
-![](https://github.com/jginguene/natation/blob/master/captures/fiche-eleve.png)
