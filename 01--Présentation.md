@@ -5,7 +5,7 @@ Pour en savoir plus sur les fonctionnalités, consultez le manuel utilisateur co
 
 ### Prérequis:
 Installer java 1.7 minimum.
-Une version peut-être installé en la téléchargeant sur 
+Une version peut-être installée en la téléchargeant sur 
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 ###Installation:
