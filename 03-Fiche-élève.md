@@ -16,12 +16,11 @@ Ces aptitudes sont sauvegarder via le bouton "Mettre à jour".
 
 ### génération des diplômes:
 
-Le bouton "Export pdf" permet de créer un fichier pdf contenant les diplomes de tous les élèves les uns à la suite des autres dans un document nommé diplomes.pdf et créé dans le répertoire du programme.
+Le bouton "Export pdf" permet de créer un fichier pdf contenant le diplome de de l'élève.
 
 Une fois le traitement terminé, le message suivant apparait:
 
 ![](https://github.com/jginguene/natation/blob/master/captures/diplomes-info.png)
 
-Ensuite le fichier pdf s'ouvre:
+Ensuite le fichier pdf s'ouvre.
 
-![](https://github.com/jginguene/natation/blob/master/captures/visu-diplomes.png)
