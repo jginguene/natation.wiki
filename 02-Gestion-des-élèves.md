@@ -13,7 +13,18 @@ Dans ce cas, un message de confirmation est affiché avant la suppression défin
 
 ![](https://github.com/jginguene/natation/blob/master/captures/suppression-eleve-confirmation.png)
 
-### 3- Ajouter un élève:
+### 3- Créer les diplomes:
+
+Le bouton "créer les diplômes de tous les élèves" permet de créer un fichier diplôme.pdf dans le répertoire d'installation de l'application contenant une page par élève, chaque page représentant le diplôme de l'élève.
+
+
+### 4- Export:
+
+Le bouton "Export" permet de créer un fichier nommé "liste-eleve.csv" ayant le même contenu que le tableau
+mais au format csv (ouvrable via Excel).
+
+
+### 5- Ajouter un élève:
 
 ![](https://github.com/jginguene/natation/blob/master/captures/ajout-eleve.png)
 
