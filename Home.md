@@ -1,4 +1,4 @@
-# Lexique:
+###  Lexique
 
 **Élève:**
 
