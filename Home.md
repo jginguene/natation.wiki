@@ -1,1 +1,11 @@
-Welcome to the natation wiki!
+# Lexique:
+
+**Élève:**
+**Aptitude:**
+**Capacité:**
+**Groupe:**
+**Niveau:**
+**Type d'aptitude:**
+
+
+
