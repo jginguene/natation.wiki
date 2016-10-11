@@ -17,6 +17,9 @@ Dans ce cas, un message de confirmation est affiché avant la suppression défin
 
 Le bouton "créer les diplômes de tous les élèves" permet de créer un fichier diplôme.pdf dans le répertoire d'installation de l'application contenant une page par élève, chaque page représentant le diplôme de l'élève.
 
+à la fin du traitement, une fenêtre d'information s'ouvre, puis le fichier diplôme.pdf est ouvert.
+
+![](https://github.com/jginguene/natation/blob/master/captures/visu-diplomes.png)
 
 ### 4- Export:
 
