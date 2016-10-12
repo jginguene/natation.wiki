@@ -6,26 +6,12 @@
 
 ### 2- Visualiser la fiche d'un élève:
 
-Si on clique sur l'icone ![](https://github.com/jginguene/natation/blob/master/img/view.png), on arrive sur la fiche
-de l"élève
+Si on clique sur l’icône ![](https://github.com/jginguene/natation/blob/master/img/view.png), on arrive sur la fiche
+de l'élève
 
-### 3- Créer les diplomes:
+### 3- Ajouter un élève:
 
-Le bouton "créer les diplômes de tous les élèves" permet de créer un fichier diplôme.pdf dans le répertoire d'installation de l'application contenant une page par élève, chaque page représentant le diplôme de l'élève.
-
-à la fin du traitement, une fenêtre d'information s'ouvre, puis le fichier diplôme.pdf est ouvert.
-
-![](https://github.com/jginguene/natation/blob/master/captures/visu-diplomes.png)
-
-### 4- Export:
-
-Le bouton "Export" permet de créer un fichier nommé "liste-eleve.csv" ayant le même contenu que le tableau
-mais au format csv (ouvrable via Excel).
-
-
-### 5- Ajouter un élève:
-
-Si on clique sur le bouton "![](https://github.com/jginguene/natation/blob/master/captures/visu-diplomes.png)" Ajouter un elève", la fenêtre d'ajout d'un élève s'affiche:
+Si on clique sur le bouton "![](https://github.com/jginguene/natation/blob/master/img/plus.png)" Ajouter un élève", la fenêtre d'ajout d'un élève s'affiche:
 
 ![](https://github.com/jginguene/natation/blob/master/captures/ajout-eleve.png)
 
@@ -35,6 +21,22 @@ Il est également possible de sélectionner le groupe de l'élève mais cela est
 En cas de non saisi du nom ou du prénom un message d'erreur apparait:
 
 ![](https://github.com/jginguene/natation/blob/master/captures/ajout-eleve-erreur.png)
+
+### 4- Créer les diplômes:
+
+Le bouton "créer les diplômes de tous les élèves" permet de créer un fichier diplôme.pdf dans le répertoire d'installation de l'application contenant une page par élève, chaque page représentant le diplôme de l'élève.
+
+à la fin du traitement, une fenêtre d'information s'ouvre, puis le fichier diplôme.pdf est ouvert.
+
+![](https://github.com/jginguene/natation/blob/master/captures/visu-diplomes.png)
+
+### 5- Export:
+
+Le bouton "Export" permet de créer un fichier nommé "liste-eleve.csv" ayant le même contenu que le tableau
+mais au format csv (ouvrable via Excel).
+
+
+
 
 
 
