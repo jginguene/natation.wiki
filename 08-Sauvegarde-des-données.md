@@ -3,7 +3,7 @@
 ### 1 Sauvegarde automatique
 
 En cas d'erreur de saisie, il est possible de revenir à un état antérieur des données.
-Au Lancement de l'application, une sauvegarde de la base est automatiquement créée dans le répertoire backup et se nomme yyyy-mm-dd-hh_natation.db où:<br/>
+Au Lancement de l'application, une sauvegarde de la base est automatiquement créée dans le répertoire backup/ de l'application et se nomme yyyy-mm-dd-hh_natation.db où:<br/>
 * <b>yyyy</b> correspond à l'année<br/>
 * <b>mm</b> correspond au numéro du mois sur 2 chiffres<br/>
 * <b>dd</b> correspond au numéro du jour dans le mois sur 2 chiffres<br/>
