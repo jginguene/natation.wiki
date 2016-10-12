@@ -7,7 +7,7 @@
 ### 2- Visualiser la fiche d'un élève:
 
 Si on clique sur l’icône ![](https://github.com/jginguene/natation/blob/master/img/view.png), on arrive sur la fiche
-de l'élève
+de l'élève.
 
 ### 3- Ajouter un élève:
 
@@ -15,12 +15,16 @@ Si on clique sur le bouton [![](https://github.com/jginguene/natation/blob/maste
 
 ![](https://github.com/jginguene/natation/blob/master/captures/ajout-eleve.png)
 
+Pour sauvegarder, il faut cliquer sur le bouton [![](https://github.com/jginguene/natation/blob/master/img/save.png) Enregistrer]
+
 Il faut obligatoirement saisir le Nom et le Prénom de l'élève.
 Il est également possible de sélectionner le groupe de l'élève mais cela est optionnel.
 
 En cas de non saisi du nom ou du prénom un message d'erreur apparait:
 
 ![](https://github.com/jginguene/natation/blob/master/captures/ajout-eleve-erreur.png)
+
+On peut également sortir de cette fenêtre sans ajouter d'élève en cliquant sur [Pour sauvegarder, il faut cliquer sur le bouton [![](https://github.com/jginguene/natation/blob/master/img/cancel.png) Annuler]
 
 ### 4- Créer les diplômes:
 
