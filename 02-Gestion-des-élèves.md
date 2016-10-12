@@ -24,7 +24,7 @@ En cas de non saisi du nom ou du prénom un message d'erreur apparait:
 
 ### 4- Créer les diplômes:
 
-Le bouton "![](https://github.com/jginguene/natation/blob/master/img/pdf.png) créer les diplômes de tous les élèves" permet de créer un fichier diplôme.pdf dans le répertoire d'installation de l'application contenant une page par élève, chaque page représentant le diplôme de l'élève.
+Le bouton [![](https://github.com/jginguene/natation/blob/master/img/pdf.png) créer les diplômes de tous les élèves] permet de créer un fichier diplôme.pdf dans le répertoire d'installation de l'application contenant une page par élève, chaque page représentant le diplôme de l'élève.
 
 à la fin du traitement, une fenêtre d'information s'ouvre, puis le fichier diplôme.pdf est ouvert.
 
@@ -32,7 +32,7 @@ Le bouton "![](https://github.com/jginguene/natation/blob/master/img/pdf.png) cr
 
 ### 5- Export:
 
-Le bouton "Export" permet de créer un fichier nommé "liste-eleve.csv" ayant le même contenu que le tableau
+Le bouton [![](https://github.com/jginguene/natation/blob/master/img/excel.png) Export] permet de créer un fichier nommé "liste-eleve.csv" ayant le même contenu que le tableau
 mais au format csv (ouvrable via Excel).
 
 
