@@ -11,7 +11,7 @@ de l'élève
 
 ### 3- Ajouter un élève:
 
-Si on clique sur le bouton "![](https://github.com/jginguene/natation/blob/master/img/plus.png) Ajouter un élève", la fenêtre d'ajout d'un élève s'affiche:
+Si on clique sur le bouton [![](https://github.com/jginguene/natation/blob/master/img/plus.png) Ajouter un élève], la fenêtre d'ajout d'un élève s'affiche:
 
 ![](https://github.com/jginguene/natation/blob/master/captures/ajout-eleve.png)
 
