@@ -1,5 +1,3 @@
-## Gestion des élèves:
-
 ### 1- Liste des élèves:
 
 ![](https://github.com/jginguene/natation/blob/master/captures/liste-eleve.png)
