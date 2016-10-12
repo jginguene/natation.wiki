@@ -4,14 +4,10 @@
 
 ![](https://github.com/jginguene/natation/blob/master/captures/liste-eleve.png)
 
-### 2- Supprimer un élève:
+### 2- Visualiser la fiche d'un élève:
 
-![](https://github.com/jginguene/natation/blob/master/captures/suppression-eleve.png)
-Il est possible de supprimer un élève en cliquant sur l’icône poubelle figurant dans la liste.
-
-Dans ce cas, un message de confirmation est affiché avant la suppression définitive de l'élève:
-
-![](https://github.com/jginguene/natation/blob/master/captures/suppression-eleve-confirmation.png)
+Si on clique sur l'icone ![](https://github.com/jginguene/natation/blob/master/img/view.png), on arrive sur la fiche
+de l"élève
 
 ### 3- Créer les diplomes:
 
@@ -28,6 +24,8 @@ mais au format csv (ouvrable via Excel).
 
 
 ### 5- Ajouter un élève:
+
+Si on clique sur le bouton "![](https://github.com/jginguene/natation/blob/master/captures/visu-diplomes.png)" Ajouter un elève", la fenêtre d'ajout d'un élève s'affiche:
 
 ![](https://github.com/jginguene/natation/blob/master/captures/ajout-eleve.png)
 
