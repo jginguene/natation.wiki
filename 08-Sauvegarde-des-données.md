@@ -15,6 +15,7 @@ Seules les 100 dernières sauvegardes sont conservées, ensuite elles sont suppr
 ### 2 Sauvegarde manuelle
 
 Il est également possible de créer soit même une sauvegarde en sélectionnant [![](https://github.com/jginguene/natation/blob/master/img/save-backup.png)  Sauvegarder] dans le menu Fichier:
+
 ![](https://github.com/jginguene/natation/blob/master/captures/menu.png) 
 
 
@@ -30,6 +31,7 @@ Si l'opération s'est bien déroulée, on a alors le message de confirmation sui
 
 En cas de mauvaise manipulation de l'application, il est ensuite possible de revenir à l'état des données
 sauvegardées dans une sauvegarde automatique ou manuelle en sélectionnant [![](https://github.com/jginguene/natation/blob/master/img/load-backup.png)  Charger] dans le menu Fichier:
+
 ![](https://github.com/jginguene/natation/blob/master/captures/menu.png) 
 
 On peut alors sélectionner un fichier portant l'extension .db qui a été précédemment créé:
