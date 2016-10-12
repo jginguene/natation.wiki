@@ -8,6 +8,7 @@ Au Lancement de l'application, une sauvegarde de la base est automatiquement cr�
 * <b>mm</b> correspond au numéro du mois sur 2 chiffres<br/>
 * <b>dd</b> correspond au numéro du jour dans le mois sur 2 chiffres<br/>
 * <b>hh</b> correspond à l'heure sur 2 chiffres<br/>
+
 Par exemple 2016-10-12-21_natation.db est une sauvegarde effectué au lancement de l'application le 12/10/2016 entre 21h et 22h.<br/>
 Si on relance plusieurs fois l'application durant une même heure seule le premier lancement déclenche une sauvegarde automatique.<br/>
 Seules les 100 dernières sauvegardes sont conservées, ensuite elles sont supprimées.
