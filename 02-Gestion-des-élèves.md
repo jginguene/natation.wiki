@@ -11,7 +11,7 @@ de l'élève
 
 ### 3- Ajouter un élève:
 
-Si on clique sur le bouton "![](https://github.com/jginguene/natation/blob/master/img/plus.png)" Ajouter un élève", la fenêtre d'ajout d'un élève s'affiche:
+Si on clique sur le bouton "![](https://github.com/jginguene/natation/blob/master/img/plus.png) Ajouter un élève", la fenêtre d'ajout d'un élève s'affiche:
 
 ![](https://github.com/jginguene/natation/blob/master/captures/ajout-eleve.png)
 
@@ -24,7 +24,7 @@ En cas de non saisi du nom ou du prénom un message d'erreur apparait:
 
 ### 4- Créer les diplômes:
 
-Le bouton "créer les diplômes de tous les élèves" permet de créer un fichier diplôme.pdf dans le répertoire d'installation de l'application contenant une page par élève, chaque page représentant le diplôme de l'élève.
+Le bouton "![](https://github.com/jginguene/natation/blob/master/img/pdf.png) créer les diplômes de tous les élèves" permet de créer un fichier diplôme.pdf dans le répertoire d'installation de l'application contenant une page par élève, chaque page représentant le diplôme de l'élève.
 
 à la fin du traitement, une fenêtre d'information s'ouvre, puis le fichier diplôme.pdf est ouvert.
 
