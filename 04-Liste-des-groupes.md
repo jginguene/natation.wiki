@@ -6,7 +6,7 @@
 
 ![](https://github.com/jginguene/natation/blob/master/captures/suppression-groupe.png)
 
-Il est possible de supprimer un groupe en cliquant sur l’icône [[![](https://github.com/jginguene/natation/blob/master/img/delete.png)] figurant dans la liste.<br/>
+Il est possible de supprimer un groupe en cliquant sur l’icône [![](https://github.com/jginguene/natation/blob/master/img/delete.png)] figurant dans la liste.<br/>
 Le bouton n'apparait que si il n'y a aucun élève dans ce groupe.<br/>
 Pour supprimer un groupe contenant des élevés il faut au préalable supprimer tous les élèves de ce groupe
 ou retirer les élèves du groupe (fonction à implémenter)
