@@ -1,5 +1,3 @@
-## Gestion des groupes:
-
 ### 1- Liste des groupes:
 
 ![](https://github.com/jginguene/natation/blob/master/captures/liste-groupe.png)
@@ -19,12 +17,21 @@ Un message de confirmation est affiché avant la suppression définitive du grou
 
 ### 3- Ajouter un groupe:
 
+Si on clique sur le bouton [![](https://github.com/jginguene/natation/blob/master/img/plus.png) Ajouter un groupe], la fenêtre d'ajout d'un groupe s'affiche:
+
 ![](https://github.com/jginguene/natation/blob/master/captures/ajout-groupe.png)
+
+Pour sauvegarder, il faut cliquer sur le bouton [![](https://github.com/jginguene/natation/blob/master/img/save.png) Enregistrer]
 
 Il faut obligatoirement saisir le nom et la description du nouveau groupe.
 En cas de non saisi du nom ou du prénom un message d'erreur apparait:
 
 ![](https://github.com/jginguene/natation/blob/master/captures/ajout-groupe-erreur.png)
+
+On peut également sortir de cette fenêtre sans ajouter d'élève en cliquant sur [Pour sauvegarder, il faut cliquer sur le bouton [![](https://github.com/jginguene/natation/blob/master/img/cancel.png) Annuler]
+
+
+
 
 
 
