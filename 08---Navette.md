@@ -17,9 +17,12 @@ Lorsque la génération est terminée, le message suivant apparait:
 Puis le fichier s'ouvre:
 ![](https://github.com/jginguene/natation/blob/master/captures/fiche-navette-pdf.png)
 
+Dans le fichier pdf, on a un niveau par page et au maximum 25 élèves par pages.
+
+
 Ce dernier est créé dans le répertoire d'installation de l'application.
 
-En cas d'erreur, le message suivant apparait:
+En cas d'erreur, le message suivant apparait:<br/>
 ![](https://github.com/jginguene/natation/blob/master/captures/fiche-navette-erreur.png)
 
 Souvent ce message survient lorsque l'on recréer un fichier existant et que ce dernier est déjà ouvert.
