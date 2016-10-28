@@ -2,6 +2,15 @@
 
 ![](https://github.com/jginguene/natation/blob/master/captures/fiche-eleve.png)
 
+Le niveau dont le titre contient une pastille est le niveau attendu de l'élève.
+La couleur de la pastille indique le degrés d’acquisition du niveau par l'élève.
+
+Chaque domaine comporte une pastille, il s'agit du degrès d'aquisition de ce domaine de compétence 
+par l'élève pour le domaine attendu.
+
+Les pastilles sont celles qui figurent sur le bilan.
+
+
 On peut sélectionner un élève dans la liste parmis tous les élèves de la base:
 
 ![](https://github.com/jginguene/natation/blob/master/captures/fiche-eleve-selection.png)
