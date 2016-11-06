@@ -40,8 +40,26 @@ mais au format csv (ouvrable via Excel).
 
 ### 5- Importer des élève:
 
-Depuis la base elève on peut exporter la liste des élèves au format csv:
+Depuis la base élève, on peut extraire la liste des élèves au format csv:
 ![](https://github.com/jginguene/natation/blob/master/captures/base-eleve.png)
+Cette opération ne peut être effectuée que par un directeur d'école.
+
+Le fichier obtenu peut alors être importé dans l'application en cliquant sur le bouton [![](https://github.com/jginguene/natation/blob/master/img/excel.png) Importer des élèves].
+
+L'écran suivant apparait alors:
+![](https://github.com/jginguene/natation/blob/master/captures/import.png)
+
+Il faut seléctionner la classe à laquelle appartiennent les élèves contenus dans le fichier.
+
+Il faut alors soit saisir le chemin complet du fichier à importer soit cliquer sur [![](https://github.com/jginguene/natation/blob/master/img/excel.png)].
+
+Un écran permet alors de parcourir les fichiers de l'ordinateur pour sélectionner le fichier à importer:
+![](https://github.com/jginguene/natation/blob/master/captures/import-selection-fichier.png)
+
+Il faut ensuite cliquer sur [ ![](https://github.com/jginguene/natation/blob/master/img/excel.png) Importer les élèves du fichier].
+
+Si le fichier est valide, et que l'import se déroule correctement, l'écran suivant apparait:
+![](https://github.com/jginguene/natation/blob/master/captures/import-confirmation.png)
 
 
 
