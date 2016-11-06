@@ -38,7 +38,10 @@ Le bouton [![](https://github.com/jginguene/natation/blob/master/img/excel.png) 
 mais au format csv (ouvrable via Excel).
 
 
+### 5- Importer des élève:
 
+Depuis la base elève on peut exporter la liste des élèves au format csv:
+![](https://github.com/jginguene/natation/blob/master/captures/base-eleve.png)
 
 
 
