@@ -47,13 +47,16 @@ Cette opération ne peut être effectuée que par un directeur d'école.
 Le fichier obtenu peut alors être importé dans l'application en cliquant sur le bouton [![](https://github.com/jginguene/natation/blob/master/img/excel.png) Importer des élèves].
 
 L'écran suivant apparait alors:
+
 ![](https://github.com/jginguene/natation/blob/master/captures/import.png)
 
 Il faut seléctionner la classe à laquelle appartiennent les élèves contenus dans le fichier.
 
-Il faut alors soit saisir le chemin complet du fichier à importer soit cliquer sur [![](https://github.com/jginguene/natation/blob/master/img/excel.png)].
+Il faut alors soit saisir le chemin complet du fichier à importer soit cliquer sur le 
+bouton[![](https://github.com/jginguene/natation/blob/master/img/excel.png)].
 
 Un écran permet alors de parcourir les fichiers de l'ordinateur pour sélectionner le fichier à importer:
+
 ![](https://github.com/jginguene/natation/blob/master/captures/import-selection-fichier.png)
 
 Il faut ensuite cliquer sur [ ![](https://github.com/jginguene/natation/blob/master/img/excel.png) Importer les élèves du fichier].
