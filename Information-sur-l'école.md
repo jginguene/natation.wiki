@@ -1,1 +1,0 @@
-Compléter les informations sur l'école
